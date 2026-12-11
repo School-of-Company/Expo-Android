@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 1
 
       - name: Gradle caching
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: |
             ~/.gradle/caches
